@@ -1,0 +1,1 @@
+# AI-Powered-Smart-Waste-Management-and-Intelligent-Waste-Sorting-System
