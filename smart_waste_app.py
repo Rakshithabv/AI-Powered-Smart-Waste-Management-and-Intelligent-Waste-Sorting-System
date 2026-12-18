@@ -204,15 +204,17 @@ st.write(
 # 2. File Paths
 # --------------------------------
 
-BASE_PATH = r"C:\Users\rraks\Downloads\RealWaste"
+# --------------------------------
+# 2. File Paths
+# --------------------------------
+
+BASE_PATH = os.path.dirname(os.path.abspath(__file__))
 
 MODEL_PATH = os.path.join(BASE_PATH, "RealWaste_cnn.keras")
 
 ENCODER_PATH = os.path.join(BASE_PATH, "label_encoder.pkl")
 
-CSV_PATH = os.path.join(
-    BASE_PATH, "realwaste-main", "Waste.csv"
-)
+CSV_PATH = os.path.join(BASE_PATH, "Waste.csv")
 
 # --------------------------------
 # 3. Load CNN Model
