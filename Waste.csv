@@ -1,0 +1,10 @@
+Item_ID,Category,Weight_grams,Material_Code
+1,Plastic,50,1
+2,Glass,100,2
+3,Paper,30,3
+4,Cardboard,60,4
+5,Metal,40,5
+6,Miscellaneous Trash,80,6
+7,Textile Trash,70,7
+8,Vegetation,150,8
+9,Food Organics,200,9
